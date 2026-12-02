@@ -1652,7 +1652,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 76,
+      "failedChecks": 77,
       "lastNotifiedAt": "2026-12-02T13:20:41.004Z"
     },
     {
@@ -1666,6 +1666,18 @@
       "error": "Таймаут соединения",
       "failedChecks": 9,
       "lastNotifiedAt": "2026-12-02T10:25:30.566Z"
+    },
+    {
+      "id": "gakkuast-kz-2026-12-02T19:00:52.683Z",
+      "monitorId": "gakkuast-kz",
+      "startedAt": "2026-12-02T19:00:52.683Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": 502,
+      "error": "HTTP 502",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-02T19:00:52.683Z"
     }
   ]
 }
