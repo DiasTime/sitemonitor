@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 95,
+      "failedChecks": 96,
       "lastNotifiedAt": "2026-12-10T15:50:59.516Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 46,
+      "failedChecks": 47,
       "lastNotifiedAt": "2026-12-10T18:45:33.165Z"
     },
     {
@@ -1750,6 +1750,138 @@
       "error": "Таймаут соединения",
       "failedChecks": 1,
       "lastNotifiedAt": "2026-12-10T18:45:33.165Z"
+    },
+    {
+      "id": "sharyn-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "sharyn-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "darynast-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "darynast-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "zhanaurpaq-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "zhanaurpaq-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "megapolisast-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "megapolisast-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "anarast-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "anarast-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "baimura-vms-svoydom-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "baimura-vms-svoydom-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "gakkuast-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "gakkuast-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "aqqain-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "aqqain-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "izetast-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "izetast-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "qaiyndy-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "qaiyndy-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
+    },
+    {
+      "id": "umit-vms-svoydom-kz-2026-12-10T19:55:41.946Z",
+      "monitorId": "umit-vms-svoydom-kz",
+      "startedAt": "2026-12-10T19:55:41.946Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-10T19:55:41.946Z"
     }
   ]
 }
