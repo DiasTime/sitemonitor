@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 71,
+      "failedChecks": 72,
       "lastNotifiedAt": "2026-12-10T03:00:46.386Z"
     },
     {
@@ -1736,8 +1736,8 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 22,
-      "lastNotifiedAt": "2026-12-09T23:30:39.619Z"
+      "failedChecks": 23,
+      "lastNotifiedAt": "2026-12-10T05:55:24.772Z"
     }
   ]
 }
