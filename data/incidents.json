@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 123,
+      "failedChecks": 124,
       "lastNotifiedAt": "2026-12-11T11:05:29.592Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 74,
+      "failedChecks": 75,
       "lastNotifiedAt": "2026-12-11T07:35:25.974Z"
     },
     {
@@ -1916,16 +1916,16 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 2,
+      "failedChecks": 3,
       "lastNotifiedAt": "2026-12-11T11:05:29.592Z"
     },
     {
       "id": "darynast-kz-2026-12-11T11:40:30.282Z",
       "monitorId": "darynast-kz",
       "startedAt": "2026-12-11T11:40:30.282Z",
-      "endedAt": null,
-      "durationMs": null,
-      "status": "ongoing",
+      "endedAt": "2026-12-11T12:15:29.687Z",
+      "durationMs": 2099405,
+      "status": "resolved",
       "statusCode": null,
       "error": "Таймаут соединения",
       "failedChecks": 1,
