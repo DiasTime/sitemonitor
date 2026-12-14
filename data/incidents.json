@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 234,
+      "failedChecks": 235,
       "lastNotifiedAt": "2026-12-14T03:15:34.785Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 185,
+      "failedChecks": 186,
       "lastNotifiedAt": "2026-12-13T23:45:30.506Z"
     },
     {
@@ -1947,9 +1947,9 @@
       "id": "qaiyndy-kz-2026-12-13T06:50:35.490Z",
       "monitorId": "qaiyndy-kz",
       "startedAt": "2026-12-13T06:50:35.490Z",
-      "endedAt": null,
-      "durationMs": null,
-      "status": "ongoing",
+      "endedAt": "2026-12-14T05:00:39.796Z",
+      "durationMs": 79804306,
+      "status": "resolved",
       "statusCode": null,
       "error": "Таймаут соединения",
       "failedChecks": 38,
