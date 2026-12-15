@@ -1,102 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "sharyn-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1979,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "darynast-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1991,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "zhanaurpaq-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1537,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "megapolisast-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1700,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "anarast-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1546,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "olen-vms-svoydom-kz-2",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 2875,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "baimura-vms-svoydom-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 2889,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "gakkuast-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1556,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "aqqain-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1222,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "izetast-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1647,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "qaiyndy-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 1106,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-15T04:55:23.410Z",
-      "monitorId": "samal-park-vms-svoydom-kz",
-      "status": "UP",
-      "statusCode": 200,
-      "responseTime": 846,
-      "error": null
-    },
-    {
       "timestamp": "2026-11-15T05:30:35.070Z",
       "monitorId": "sharyn-kz",
       "status": "UP",
@@ -127758,6 +127662,110 @@
       "status": "UP",
       "statusCode": 200,
       "responseTime": 720,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "sharyn-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 3335,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "darynast-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 3203,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "zhanaurpaq-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 2499,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "megapolisast-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 2586,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "anarast-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 2438,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "olen-vms-svoydom-kz-2",
+      "status": "DOWN",
+      "statusCode": 502,
+      "responseTime": 3280,
+      "error": "HTTP 502"
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "baimura-vms-svoydom-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 2648,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "gakkuast-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 2278,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "aqqain-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 1663,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "izetast-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 1965,
+      "error": null
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "qaiyndy-kz",
+      "status": "DOWN",
+      "statusCode": null,
+      "responseTime": null,
+      "error": "Таймаут соединения"
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "samal-park-vms-svoydom-kz",
+      "status": "DOWN",
+      "statusCode": null,
+      "responseTime": null,
+      "error": "Таймаут соединения"
+    },
+    {
+      "timestamp": "2026-12-15T04:55:24.409Z",
+      "monitorId": "umit-vms-svoydom-kz",
+      "status": "UP",
+      "statusCode": 200,
+      "responseTime": 1279,
       "error": null
     }
   ]
