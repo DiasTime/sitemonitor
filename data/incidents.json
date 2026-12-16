@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 314,
+      "failedChecks": 315,
       "lastNotifiedAt": "2026-12-16T00:10:28.296Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 265,
+      "failedChecks": 266,
       "lastNotifiedAt": "2026-12-16T03:00:47.395Z"
     },
     {
@@ -1964,8 +1964,8 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 77,
-      "lastNotifiedAt": "2026-12-15T21:15:31.171Z"
+      "failedChecks": 78,
+      "lastNotifiedAt": "2026-12-16T03:35:26.956Z"
     },
     {
       "id": "anarast-kz-2026-12-15T07:50:28.048Z",
