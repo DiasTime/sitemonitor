@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 399,
+      "failedChecks": 400,
       "lastNotifiedAt": "2026-12-18T03:25:26.392Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 350,
+      "failedChecks": 351,
       "lastNotifiedAt": "2026-12-17T23:55:24.632Z"
     },
     {
@@ -1964,7 +1964,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 162,
+      "failedChecks": 163,
       "lastNotifiedAt": "2026-12-18T00:31:10.380Z"
     },
     {
@@ -1988,8 +1988,20 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 1,
+      "failedChecks": 2,
       "lastNotifiedAt": "2026-12-18T04:35:26.425Z"
+    },
+    {
+      "id": "gakkuast-kz-2026-12-18T05:10:37.254Z",
+      "monitorId": "gakkuast-kz",
+      "startedAt": "2026-12-18T05:10:37.254Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-18T05:10:37.254Z"
     }
   ]
 }
