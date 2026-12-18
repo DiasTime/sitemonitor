@@ -1150,6 +1150,14 @@ dashboard at the cost of more commits.
   get a few through; the staleness check is the bound that always holds.) It
   cannot read your monitors. Set `HEARTBEAT_TOKEN` if even the timestamp should
   stay private.
+- **`/api/support/outages`** is read by the SvoyApp support assistant, which has
+  no session either. It answers only to `Authorization: Bearer
+  <SUPPORT_API_TOKEN>` (constant-time comparison) and refuses with 503 while
+  the variable is unset. It returns each monitor's id, name, URL without query
+  string, status (`UP`, `DOWN`, `PAUSED`), the start of an open outage, its
+  error text and the last check time, plus `stale: true` once the last check is
+  over two hours old. Never login fields, credentials or tokens, and it writes
+  nothing.
 - `data/subscribers.json` is the one data file that is about people rather than
   sites. With `SUBSCRIBERS_KEY` set (Actions secret and Vercel variable, same
   value) it is stored AES-256-GCM encrypted; the run's log and the commit
@@ -1233,6 +1241,7 @@ a while. If that matters, ask GitHub Support to purge cached views.
 | `SUBSCRIBERS_KEY` | no | — | Same key as the Actions secret, so webhook `/start` and `/stop` can read and write the encrypted list |
 | `DISPLAY_TIMEZONE` | no | `UTC` | Zone for the timestamp in `/status` |
 | `STALE_AFTER_MINUTES` | no | `90` | When `/status` warns that its data is old |
+| `SUPPORT_API_TOKEN` | no | — | Bearer token for `/api/support/outages`; unset, the endpoint answers 503 |
 
 **GitHub Actions secrets**
 
