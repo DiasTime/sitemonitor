@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 412,
+      "failedChecks": 413,
       "lastNotifiedAt": "2026-12-18T09:50:47.764Z"
     },
     {
@@ -1736,7 +1736,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 363,
+      "failedChecks": 364,
       "lastNotifiedAt": "2026-12-18T06:20:34.486Z"
     },
     {
@@ -1964,7 +1964,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 175,
+      "failedChecks": 176,
       "lastNotifiedAt": "2026-12-18T06:55:27.091Z"
     },
     {
@@ -2007,9 +2007,9 @@
       "id": "sharyn-kz-2026-12-18T09:50:47.764Z",
       "monitorId": "sharyn-kz",
       "startedAt": "2026-12-18T09:50:47.764Z",
-      "endedAt": null,
-      "durationMs": null,
-      "status": "ongoing",
+      "endedAt": "2026-12-18T11:35:30.570Z",
+      "durationMs": 6282806,
+      "status": "resolved",
       "statusCode": null,
       "error": "Таймаут соединения",
       "failedChecks": 5,
