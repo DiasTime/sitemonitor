@@ -5,11 +5,12 @@ import { SESSION_COOKIE, verifySessionToken } from '@/lib/auth'
 /**
  * Paths that must stay reachable without a session.
  *
- * Two of these are called by machines that have no session and never will:
- * `/api/heartbeat`, the outside clock that repairs a missed schedule, and
- * `/api/telegram`, the bot's webhook. They carry their own tokens instead —
- * HEARTBEAT_TOKEN, which is optional, and TELEGRAM_WEBHOOK_SECRET, without
- * which the webhook refuses to answer at all.
+ * Three of these are called by machines that have no session and never will:
+ * `/api/heartbeat`, the outside clock that repairs a missed schedule,
+ * `/api/telegram`, the bot's webhook, and `/api/support/outages`, read by the
+ * SvoyApp support assistant. They carry their own tokens instead —
+ * HEARTBEAT_TOKEN, which is optional, and TELEGRAM_WEBHOOK_SECRET and
+ * SUPPORT_API_TOKEN, without which those endpoints refuse to answer at all.
  */
 const PUBLIC_API = [
   '/api/auth/login',
@@ -17,6 +18,7 @@ const PUBLIC_API = [
   '/api/auth/session',
   '/api/heartbeat',
   '/api/telegram',
+  '/api/support/outages',
 ]
 
 export async function middleware(request: NextRequest) {
