@@ -1712,8 +1712,8 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 407,
-      "lastNotifiedAt": "2026-12-18T03:25:26.392Z"
+      "failedChecks": 408,
+      "lastNotifiedAt": "2026-12-18T09:50:47.764Z"
     },
     {
       "id": "samal-park-vms-svoydom-kz-2026-12-08T12:35:26.597Z",
@@ -1736,7 +1736,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 358,
+      "failedChecks": 359,
       "lastNotifiedAt": "2026-12-18T06:20:34.486Z"
     },
     {
@@ -1964,7 +1964,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 170,
+      "failedChecks": 171,
       "lastNotifiedAt": "2026-12-18T06:55:27.091Z"
     },
     {
@@ -1988,7 +1988,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 9,
+      "failedChecks": 10,
       "lastNotifiedAt": "2026-12-18T04:35:26.425Z"
     },
     {
@@ -2000,8 +2000,20 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 8,
+      "failedChecks": 9,
       "lastNotifiedAt": "2026-12-18T05:10:37.254Z"
+    },
+    {
+      "id": "sharyn-kz-2026-12-18T09:50:47.764Z",
+      "monitorId": "sharyn-kz",
+      "startedAt": "2026-12-18T09:50:47.764Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-18T09:50:47.764Z"
     }
   ]
 }
