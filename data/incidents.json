@@ -1712,7 +1712,7 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 557,
+      "failedChecks": 558,
       "lastNotifiedAt": "2026-12-21T21:00:50.931Z"
     },
     {
@@ -1736,8 +1736,8 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 508,
-      "lastNotifiedAt": "2026-12-21T17:30:43.243Z"
+      "failedChecks": 509,
+      "lastNotifiedAt": "2026-12-21T23:55:32.018Z"
     },
     {
       "id": "baimura-vms-svoydom-kz-2026-12-10T18:45:33.165Z",
@@ -1964,7 +1964,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 320,
+      "failedChecks": 321,
       "lastNotifiedAt": "2026-12-21T18:05:30.571Z"
     },
     {
@@ -2036,7 +2036,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 32,
+      "failedChecks": 33,
       "lastNotifiedAt": "2026-12-21T18:05:30.571Z"
     }
   ]
