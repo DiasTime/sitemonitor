@@ -1707,9 +1707,9 @@
       "id": "olen-vms-svoydom-kz-2-2026-12-08T12:35:26.597Z",
       "monitorId": "olen-vms-svoydom-kz-2",
       "startedAt": "2026-12-08T12:35:26.597Z",
-      "endedAt": null,
-      "durationMs": null,
-      "status": "ongoing",
+      "endedAt": "2026-12-22T13:00:52.913Z",
+      "durationMs": 1211126316,
+      "status": "resolved",
       "statusCode": 502,
       "error": "HTTP 502",
       "failedChecks": 580,
@@ -1964,8 +1964,8 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 343,
-      "lastNotifiedAt": "2026-12-22T06:55:27.879Z"
+      "failedChecks": 344,
+      "lastNotifiedAt": "2026-12-22T13:00:52.913Z"
     },
     {
       "id": "anarast-kz-2026-12-15T07:50:28.048Z",
@@ -2036,8 +2036,8 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 55,
-      "lastNotifiedAt": "2026-12-22T06:55:27.879Z"
+      "failedChecks": 56,
+      "lastNotifiedAt": "2026-12-22T13:00:52.913Z"
     }
   ]
 }
