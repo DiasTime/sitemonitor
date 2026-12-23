@@ -1964,7 +1964,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 397,
+      "failedChecks": 398,
       "lastNotifiedAt": "2026-12-23T14:40:45.873Z"
     },
     {
@@ -2048,8 +2048,8 @@
       "status": "ongoing",
       "statusCode": 502,
       "error": "HTTP 502",
-      "failedChecks": 22,
-      "lastNotifiedAt": "2026-12-23T14:05:33.385Z"
+      "failedChecks": 23,
+      "lastNotifiedAt": "2026-12-23T20:30:46.595Z"
     },
     {
       "id": "samal-park-vms-svoydom-kz-2026-12-23T07:40:36.117Z",
@@ -2060,8 +2060,8 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 22,
-      "lastNotifiedAt": "2026-12-23T14:05:33.385Z"
+      "failedChecks": 23,
+      "lastNotifiedAt": "2026-12-23T20:30:46.595Z"
     }
   ]
 }
