@@ -1964,8 +1964,8 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 420,
-      "lastNotifiedAt": "2026-12-24T03:30:46.468Z"
+      "failedChecks": 421,
+      "lastNotifiedAt": "2026-12-24T09:55:47.221Z"
     },
     {
       "id": "anarast-kz-2026-12-15T07:50:28.048Z",
@@ -2055,9 +2055,9 @@
       "id": "samal-park-vms-svoydom-kz-2026-12-23T07:40:36.117Z",
       "monitorId": "samal-park-vms-svoydom-kz",
       "startedAt": "2026-12-23T07:40:36.117Z",
-      "endedAt": null,
-      "durationMs": null,
-      "status": "ongoing",
+      "endedAt": "2026-12-24T09:55:47.221Z",
+      "durationMs": 94511104,
+      "status": "resolved",
       "statusCode": null,
       "error": "Таймаут соединения",
       "failedChecks": 45,
