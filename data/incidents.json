@@ -1964,7 +1964,7 @@
       "status": "ongoing",
       "statusCode": null,
       "error": "Таймаут соединения",
-      "failedChecks": 587,
+      "failedChecks": 588,
       "lastNotifiedAt": "2026-12-28T10:00:52.505Z"
     },
     {
@@ -2074,6 +2074,18 @@
       "error": "HTTP 502",
       "failedChecks": 14,
       "lastNotifiedAt": "2026-12-28T03:45:33.805Z"
+    },
+    {
+      "id": "olen-vms-svoydom-kz-2-2026-12-28T11:10:38.462Z",
+      "monitorId": "olen-vms-svoydom-kz-2",
+      "startedAt": "2026-12-28T11:10:38.462Z",
+      "endedAt": null,
+      "durationMs": null,
+      "status": "ongoing",
+      "statusCode": null,
+      "error": "Таймаут соединения",
+      "failedChecks": 1,
+      "lastNotifiedAt": "2026-12-28T11:10:38.462Z"
     }
   ]
 }
